@@ -110,7 +110,7 @@ Syntax:
 ```csharp
 sealed class Vehicle { }
 class Car : Vehicle { }   // error: a sealed class can't be inherited
-
+```
 
 ### References
 [C# Classes and Objects](https://www.w3schools.com/cs/cs_classes.php)
