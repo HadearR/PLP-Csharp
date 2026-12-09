@@ -1,3 +1,8 @@
+## Classes and Inheritance in C#
+
+This tutorial covers how C# handles objects and inheritance. Runnable code is in [Classes.cs](https://github.com/HadearR/PLP-Csharp/blob/main/ConsoleApp1/Classes.cs).
+
+
 1. Does your language support objects or something similar (e.g., structs or records)?
 1. Are there naming conventions for objects, instance variables, or functions that people
 writing in your language should be aware of?
