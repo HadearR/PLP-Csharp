@@ -19,7 +19,7 @@ class Dog
 }
 ```
 ### 2. Are there naming conventions?
-| What you're naming | Convention |
+| Element | Convention |
 |---|---|
 | Classes| `PascalCase` |
 | Methods | `PascalCase`|
