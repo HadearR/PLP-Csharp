@@ -73,12 +73,14 @@ C# does **not** support multiple inheritance of classes. A class can have only o
 **Overloading** means several methods have the same name but different parameters. The compiler picks the right one based on the arguments you pass. You can overload by changing:
 
 * the **number** of parameters
+  
 Syntax:
 ```csharp
 int Add(int a, int b)
 int Add(int a, int b, int c)
 ```
 * the **data types** of the parameters
+
 Syntax:
 ```csharp
 int Multiply(int a, int b)
@@ -86,6 +88,7 @@ double Multiply(double a, double b)
 ```
 
 * the **order** of the parameters
+  
 Syntax:
 ```csharp
 void Display(string name, int id)
@@ -106,6 +109,7 @@ Changing only the return type or parameter names does not create method overload
 | Return type alone cannot distinguish overloads. | Return type must be compatible with the overridden method. |
 
 A class or an overridden method can be marked `sealed` to stop further inheriting or overriding.
+
 Syntax:
 ```csharp
 sealed class Vehicle { }
@@ -114,7 +118,11 @@ class Car : Vehicle { }   // error: a sealed class can't be inherited
 
 ### References
 [C# Classes and Objects](https://www.w3schools.com/cs/cs_classes.php)
+
 [C# identifier naming rules and conventions](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/identifier-names)
+
 [Object Class](https://learn.microsoft.com/en-us/dotnet/api/system.object?view=net-11.0)
+
 [C# Inheritance](https://www.w3schools.com/cs/cs_inheritance.php)
+
 [Method OVerloading in C#](https://www.geeksforgeeks.org/c-sharp/method-overloading-in-c-sharp/)
