@@ -97,6 +97,20 @@ Changing only the return type or parameter names does not create method overload
 
 ### 6. Is there anything else that's important to know about objects and inheritance?
 
+| Method Overloading | Method Overriding |
+|---|---|
+| Uses the same method name with different parameter signatures. | Uses the same method signature with a new implementation. |
+| Represents compile-time polymorphism. | Represents runtime polymorphism. |
+| Can involve methods declared in the same class or inherited methods. | Requires inheritance. |
+| Does not require `virtual` or `override` keywords. | Uses `override` to override an inherited `virtual` or `abstract` method. |
+| Return type alone cannot distinguish overloads. | Return type must be compatible with the overridden method. |
+
+A class or an overridden method can be marked `sealed` to stop further inheriting or overriding.
+Syntax:
+```csharp
+sealed class Vehicle { }
+class Car : Vehicle { }   // error: a sealed class can't be inherited
+
 
 ### References
 [C# Classes and Objects](https://www.w3schools.com/cs/cs_classes.php)
